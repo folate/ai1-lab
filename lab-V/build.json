@@ -1,0 +1,12 @@
+{
+  "electron": {
+    "mac": {
+      "package": ["dmg"]
+    },
+    "windows": {
+      "package": [
+        "zip"
+      ]
+    }
+  }
+}
